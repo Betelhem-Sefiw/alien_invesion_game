@@ -15,7 +15,7 @@ This project was developed while learning game development concepts from *Python
 
 Example:
 
-![Alien Invasion Gameplay](images/gameplay.png)
+![Alien Invasion Gameplay](in the images folder)
 
 ---
 
@@ -128,10 +128,12 @@ Collision detection
 Game loops
 File organization
 Debugging Python applications
-##Autor
+👩‍💻 Author
+
+Betelhem Sefiw
+
 Software Engineering Student
 Interested in Python, Web Development, Artificial Intelligence, and Software Engineering.
-
 
 📜 License
 
