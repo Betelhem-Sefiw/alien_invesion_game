@@ -11,7 +11,6 @@ This project was developed while learning game development concepts from *Python
 
 ## 🎮 Game Preview
 
-(Add your screenshot here)
 
 Example:
 
