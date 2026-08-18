@@ -134,26 +134,3 @@ Betelhem Sefiw
 Software Engineering Student
 Interested in Python, Web Development, Artificial Intelligence, and Software Engineering.
 
-📜 License
-
-This project is for educational purposes and learning.
-
-
-### Before pushing to GitHub:
-I recommend adding:
-1. A screenshot of your running game:
-
-images/gameplay.png
-
-
-2. A GIF showing gameplay:
-
-assets/demo.gif
-
-
-3. A better repository name:
-
-alien-invasion-pygame
-
-
-This will look much stronger as a portfolio project.
